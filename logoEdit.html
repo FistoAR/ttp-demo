@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Required meta tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="./css/style2.css?v=6">
+  <!-- Font Awesome 5 cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.9.0/css/all.min.css"
+    integrity="sha512-q3eWabyZPc1XTCmF+8/LuE1ozpg5xxn7iO89yfSOd5/oKvyqLngoNGsx8jq92Y8eXJ/IRxQbEC+FGSYxtk2oiw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Font Awesome 6 cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Normalise -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css">
+
+
+  <script src='https://cdn.jsdelivr.net/npm/a-color-picker@1.1.8/dist/acolorpicker.js'></script>
+  <link rel="icon" href="./image/terra-tech-logo_tab.png" type="image/x-icon">
+  <link rel="shortcut icon" href="./image/terra-tech-logo_tab.png" type="image/x-icon">
+
+
+  <title>Terra Tech Packs</title>
+
+</head>
+
+<body class="editpage">
+
+  <nav class="navbar navbar-expand-xl navbar-dark bg-dark sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand py-0" href="#">
+        <img src="image/terra-tech-logo.png" alt="terra tech logo" class="img-fluid navbar-brand-img">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mb-2 ms-auto mb-lg-0 d-flex justify-content-end">
+          <li class="nav-item me-3">
+            <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+          </li>
+          <li class="nav-item me-3">
+            <a class="nav-link" href="./index.html#about-section">About</a>
+          </li>
+          <li class="nav-item me-3">
+            <a class="nav-link" href="./index.html#products-section">Products</a>
+          </li>
+          <li class="nav-item me-3">
+            <a class="nav-link" href="./index.html#contact-section">Contact</a>
+          </li>
+          <li class="nav-item me-3">
+            <a class="nav-link digital-cat-btn" href="/DigitalCatalogue/" target="_blank">DIGITAL CATALOGUE
+              <div id="nav_flip"></div>
+              <!-- <img src="./image/nav/customise_btn_image.svg" alt="digital catalogue image"> -->
+            </a>
+          </li>
+          <li class="nav-item me-3">
+            <a class="nav-link" href="https://www.youtube.com/results?search_query=terra+teach+packs" target="_blank"><i
+                class="fa-brands fa-youtube" style="font-size: x-large; color: red;"></i></a>
+          </li>
+          <button class="btn btn-warning text-white me-3"><a href="https://wa.me/+918220363639" target="_blank"
+              class="text-white text-decoration-none">PLACE YOUR ORDER</a></button>
+
+        </ul>
+        <form class="d-flex">
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <section class="editor-section">
+
+    <div class="edit-panel row">
+      <!-- Left Panel Left Side -->
+      <div class="col-35">
+        <div class="models-btn" id="model_btn_container">
+          <a onclick="showTool('tool1'); changeModel2();" data-tool="tool1">
+            <i class='fas fa-box-open'></i><br>
+            Models
+          </a>
+
+        </div>
+        <div class="edit-btn" id="edit_btn_container">
+          <a onclick="showTool('tool2');" data-tool="tool2">
+            <i class="far fa-edit"></i> <br>
+            Edit
+          </a>
+        </div>
+        <div class="background-color-btn" id="background_btn_container">
+          <a onclick="showTool('tool3');" data-tool="tool3">
+            <i class="fas fa-palette"></i> <br>
+            Background
+          </a>
+        </div>
+        <!-- <div class="texture-color-btn">
+                    <a onclick="showTool('tool4'); changeModel()" data-tool="tool4">
+                      <i class="fas fa-paint-brush"></i> <br>
+                    Texture
+                    </a>
+                </div> -->
+
+      </div>
+      <!-- Left Panel Right side -->
+      <div class="col-95">
+        <!-- Model tool content -->
+        <div class="model-tool tool-content active" id="tool1-content">
+          <div class="row model-row">
+            <div class="col-6">
+
+              <a onclick="openGLB('round120_ml'); showOneTexture();">
+
+                <div class="card">
+                  <div class="card-image"><img src="./images/120 ml round container.webp" alt=""></div>
+                  <div class="card-body">
+                    <p class="card-text">120ml Round Container</p>
+
+                  </div>
+                </div>
+              </a>
+
+            </div>
+            <div class="col-6">
+
+              <a onclick="openGLB('round250_ml');showOneTexture();">
+                <div class="card">
+                  <div class="card-image"><img src="./images/250 ml round container.webp" alt=""></div>
+                  <div class="card-body">
+                    <p class="card-text">250ml Round Container</p>
+
+
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="col-6">
+              <a onclick="openGLB('glass250_ml');showOneTexture();">
+                <div class="card">
+                  <div class="card-image"><img src="./images/250ml glass round.webp" alt=""></div>
+                  <div class="card-body">
+                    <p class="card-text">250ml Glass Round</p>
+
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="col-6">
+              <a onclick="openGLB('round300_ml');showOneTexture();">
+                <div class="card">
+                  <div class="card-image"><img src="./images/300ml round container.webp" alt=""></div>
+                  <div class="card-body">
+                    <p class="card-text">300ml Round Container</p>
+
+
+                  </div>
+                </div>
+              </a>
+            </div>
+            <!-- 500 ml round container -->
+            <div class="col-6">
+              <a onclick="openGLB('round500_ml');showOneTexture();">
+                <div class="card">
+                  <div class="card-image"><img src="./images/500ml_round_container.webp" alt=""></div>
+                  <div class="card-body">
+                    <p class="card-text">500ml Round Container</p>
+
+
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="col-6">
+              <a onclick="openGLB('container450_ml');showOneTexture();">
+                <div class="card">
+                  <div class="card-image"><img src="./images/450ml container.webp" alt=""></div>
+                  <div class="card-body">
+                    <p class="card-text">500gms / 450ml Container</p>
+
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="col-6">
+              <a onclick="openGLB('container500_ml');showOneTexture();">
+                <div class="card">
+                  <div class="card-image"><img src="./images/500ml container.webp" alt=""></div>
+                  <div class="card-body">
+                    <p class="card-text">500ml Container</p>
+
+                  </div>
+                </div>
+              </a>
+            </div>
+            <!-- 500 ml rectangular -->
+            <div class="col-6">
+              <a onclick="openGLB('rectangular500_ml');showOneTexture();">
+                <div class="card">
+                  <div class="card-image"><img src="./images/500 ml rectangular container.webp" alt=""></div>
+                  <div class="card-body">
+                    <p class="card-text">500ml Rectangular Container</p>
+
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="col-6">
+              <a onclick="openGLB('rectangular650_ml');showOneTexture();">
+                <div class="card">
+                  <div class="card-image"><img src="./images/650_ml_rectangular_container.webp" alt=""></div>
+                  <div class="card-body">
+                    <p class="card-text">650ml Rectangular Container</p>
+
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="col-6">
+              <a onclick="openGLB('roundContainer750_ml');showOneTexture();">
+                <div class="card">
+                  <div class="card-image"><img src="./images/750ml_round_container.webp" alt=""></div>
+                  <div class="card-body">
+                    <p class="card-text">750ml Round Container</p>
+
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="col-6">
+              <a onclick="openGLB('rectangular750_ml');showOneTexture();">
+                <div class="card">
+                  <div class="card-image"><img src="./images/750ml_rectangular_container.webp" alt=""></div>
+                  <div class="card-body">
+                    <p class="card-text">750ml Rectangular Container</p>
+
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="col-6">
+              <a onclick="openGLB('sweet250_ml');opentwoTexture();">
+                <div class="card">
+                  <div class="card-image"><img src="./images/250gms sweet box.webp" alt=""></div>
+                  <div class="card-body">
+                    <p class="card-text">250gms Sweet box</p>
+
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="col-6">
+              <a onclick="openGLB('sweet250_ml_te');opentwoTexture();">
+                <div class="card">
+                  <div class="card-image"><img src="./images/250gms_sweet_box_te.webp" alt=""></div>
+                  <div class="card-body">
+                    <p class="card-text">TE 250 G Sweet Box</p>
+
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="col-6">
+              <a onclick="openGLB('sweet500_ml');opentwoTexture();">
+                <div class="card">
+                  <div class="card-image"><img src="./images/500 gms sweet box.webp" alt=""></div>
+                  <div class="card-body">
+                    <p class="card-text">500gms Sweet Box</p>
+
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="col-6">
+              <a onclick="openGLB('sweet500_ml_te');opentwoTexture();">
+                <div class="card">
+                  <div class="card-image"><img src="./images/500gms_sweet_box_te.webp" alt=""></div>
+                  <div class="card-body">
+                    <p class="card-text">TE 500 G Sweet Box</p>
+
+                  </div>
+                </div>
+              </a>
+            </div>
+            <!-- 1000gms sweet -->
+            <div class="col-6">
+              <a onclick="openGLB('sweet1000_gms');showOneTexture();">
+                <div class="card">
+                  <div class="card-image"><img src="./images/1000gms sweet box.webp" alt=""></div>
+                  <div class="card-body">
+                    <p class="card-text">1Kg Sweet Box</p>
+
+                  </div>
+                </div>
+              </a>
+            </div>
+            <div class="col-6">
+              <a onclick="openGLB('round1000_ml');showOneTexture();">
+                <div class="card">
+                  <div class="card-image"><img src="./images/1000ml.webp" alt=""></div>
+                  <div class="card-body">
+                    <p class="card-text">1000ml Round Container</p>
+
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Edit tool content -->
+        <div class="edit-tool tool-content" id="tool2-content">
+
+          <div class="edit-materials">
+            <h4>Materials</h4>
+            <h5>Top</h5>
+
+            <div class="edit-color-container">
+              <div class="white-material">
+                <a href="#"><span class="color-btn" data-color="#fff"></span></a>
+                <p>White</p>
+              </div>
+
+              <div class="transparent-material">
+                <a href="#"><img src="./images/New Project.png" alt="">
+                </a>
+                <p>Transparent</p>
+              </div>
+
+
+            </div>
+            <div class="color-input">
+              <input type="color" name="topMaterialColor" id="topColorInput">
+              <input type="text" name="colorDisplay1" id="colorDisplay" readonly>
+            </div>
+
+
+            <h5 class="material-bottom-text">Bottom</h5>
+
+            <div class="edit-color-container2">
+              <div class="white-material">
+                <a href="#"><span class="color-btn"></span></a>
+                <p>White</p>
+              </div>
+
+              <div class="black-material">
+                <a href="#"><span class="color-btn" data-color="#000"></span></a>
+                <p>Black</p>
+              </div>
+
+              <div class="transparent-material" id="transparent-btn">
+                <a href="#"><img src="./images/New Project.png" alt="">
+                </a>
+                <p>Transparent</p>
+              </div>
+            </div>
+
+
+          </div>
+          <div class="color-input">
+            <input type="color" name="topMaterialColor" id="topColorInput2">
+            <input type="text" name="colorDisplay2" id="colorDisplay2" readonly>
+          </div>
+
+
+
+          <div class="netural-lighting">
+            <label for="netural_lighting">Neutral Lighting</label> <input type="checkbox" name="netural_lighting"
+              id="neutral_light">
+          </div>
+        </div>
+
+        <!-- Background tool content -->
+        <div class="background-tool tool-content" id="tool3-content">
+          <h4>Background Color</h4>
+
+          <div class="picker" acp-color="#848484" acp-show-alpha>
+          </div>
+        </div>
+        <div class="texture-tool tool-content" id="tool4-content">
+          <h4>Textures</h4>
+
+        </div>
+
+      </div>
+    </div>
+
+    <div class="models" id="right-side-editor">
+      <div class="row">
+        <div class="col-6"></div>
+      </div>
+    </div>
+
+    <div class="pattern-edit-container" id="Pattern-Container">
+      <h3>Mockups</h3>
+      <div class="texture-btns-container">
+
+        <a id="patternbtn1" data-check-id="pattern1">
+          <div class="texture1">
+            <img src="./images/pattern/pattern1.webp" alt="" id="textImg1">
+          </div>
+        </a>
+        <a id="patternbtn2" data-check-id="pattern2">
+          <div class="texture2">
+            <img src="./images/pattern/pattern2.webp" alt="" id="textImg2">
+          </div>
+        </a>
+        <a id="patternbtn3" data-check-id="pattern3">
+          <div class="texture3">
+            <img src="./images/pattern/pattern3.webp" alt="" id="textImg3">
+          </div>
+        </a>
+
+      </div>
+      <div class="container logo-container">
+        <input type="file" id="logoInput" style="display: none;">
+        <a class="btn btn-warning my-2" id="logoFetch" style="width: 100%;">Upload your own Logo</a>
+        <span class="logo-note">* Logo upload is available only for logo models</span>
+      </div>
+    </div>
+
+    <div class="texture-edit-container" id="texturesContainer" >
+      <h4 id="showMsg">* Edit option not available for texture models.</h4>
+      <div class="texture-btn-container">
+        <a id="texturebtn1">
+          <div class="texturebtn11">
+            <img src="./images/120ml_round_terra_1.webp" alt="texture images1" id="textureImg1" data-original-image="">
+          </div>
+        </a>
+        <a id="texturebtn2">
+          <div class="texturebtn22">
+            <img src="./images/120ml_round_terra_2.webp" alt="texture images2" id="textureImg2" data-original-image="">
+          </div>
+        </a>
+        <a id="texturebtn3">
+          <div class="texturebtn33">
+            <img src="./images/120ml_round_terra_3.webp" alt="texture images3" id="textureImg3" data-original-image="">
+          </div>
+        </a>
+
+      </div>
+      <input type="file" id="textureUploadContainer">
+      <a class="btn btn-warning text-dark my-4 mx-auto" id="uploadBtnT">Upload your IML Design</a>
+      <span id="uploadPlain">* Design Size: 10067px x 1867px (W x H)</span>
+
+      <input type="file" id="textureUploadContainer2">
+      <a class="btn btn-warning text-dark my-4 mx-auto" id="uploadBtnT2">Upload your IML Design - Top</a>
+      <span id="uploadTop" style="display: none;">* Design Size: 1461x 1100 (W x H)</span>
+
+      <input type="file" id="textureUploadContainer3">
+      <a class="btn btn-warning text-dark my-4 mx-auto" id="uploadBtnT3">Upload your IML Design - Bottom</a>
+      <span id="uploadBottom" style="display: none;">* Design Size: 5533x 404 (W x H)</span>
+    </div>
+
+    <div class="model-information">
+      <span id="model_info" style="display: none;">120ml Round Container</span>
+    </div>
+
+    <!-- **************************** export form ************************************ -->
+
+    <div class="details-model" id="details_model_id">
+      <a class="fa fa-times" id="close_model2" onclick="closeForm();"></a>
+      <form action="javascript:void(0)" method="post" onsubmit="openPopup()">
+        <h3>Enter Details to Continue</h3>
+        <div class="details-input-feild">
+          <input type="text" placeholder="Enter Name" name="customer_name" required id="customername">
+          <input type="email" placeholder="Enter Email" name="customer_mail" required id="customermail">
+          <a class="btn btn-success" name="otpButton" id="otpButton">Send OTP</a>
+          <input type="text" name="otpText" id="otpText" placeholder="Enter OTP Sent To Your Email">
+          <span id="otpStatus"></span>
+          <input type="text" placeholder="Enter Phone Number" name="customer_phone" minlength="10" maxlength="15" required id="customerphone">
+
+        </div>
+        <button type="submit" value="submit" name="details_btn" id="submitBtn">Submit</button>
+      </form>
+    </div>
+
+
+    <!-- <script>
+
+        // Function for export button
+        function openPopup() {
+   // Get form data
+   var name = document.getElementById('customername').value;
+   var email = document.getElementById('customermail').value;
+   var phone = document.getElementById('customerphone').value;
+
+   // Open a new pop-up window/tab with the PHP script
+   var popupWindow = window.open('process_form.php?name=' + encodeURIComponent(name) + '&email=' + encodeURIComponent(email) + '&phone=' + encodeURIComponent(phone), '_blank', 'width=400,height=400');
+
+   // Handle actions after data saving is complete
+   popupWindow.onload = function () {
+
+       // Check if the PHP script echoed "Data saved successfully!"
+       var popupContent = popupWindow.document.body.innerText || popupWindow.document.body.textContent;
+       if (popupContent.includes('Thank You..')) {
+           // Trigger an alert in the base HTML file
+           if (popupWindow && popupWindow.opener) {
+               // popupWindow.opener.alert('Data saved successfully!');
+               // document.getElementById('details_model_id').classList.add('remove');
+               document.getElementById('details_model_id').classList.remove('show');
+
+               document.cookie = "dropdownShown=true; expires=Fri, 31 Dec 9999 23:59:59 GMT; path=/";
+
+             
+                var getSignInButton = document.getElementById('toggleDropdownButton');
+                getSignInButton.innerHTML = 'Signed In';
+                getSignInButton.style.pointerEvents = 'none';
+
+               var dropdownButton = document.getElementById('toggleDropdownButton');
+               var dropdown = new bootstrap.Dropdown(dropdownButton);
+               dropdown.show();
+             
+
+           }
+       }
+   };
+
+   // Prevent the form from submitting in the base tab
+   return false;
+}
+       </script> -->
+
+
+    <!-- ******************************* model viewer container ********************************* -->
+
+    <div class="div-model">
+
+      <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.2.0/model-viewer.min.js"></script>
+      <!-- <script src="https://unpkg.com/@google/model-viewer@1.12.0/dist/model-viewer-umd.js"></script> -->
+
+      <model-viewer id="preview_model" ar ar-modes="webxr" ar-scale="fixed" camera-orbit="-30deg auto auto" disable-zoom
+        disable-tap disable-pan shadow-intensity="0.2" camera-controls touch-action="pan-y"
+        src="./glb_files/logo_120 ml round.glb" tone-mapping="commerce" alt="3d Model" min-field-of-view="50deg">
+
+
+
+      </model-viewer>
+
+    </div>
+
+
+
+    <!-- ***************************************** bottom editor panel *************************************** -->
+
+
+
+    <div class="bottom-editor">
+
+      <a class="zoom-in-tool" title="zoom in" id="zoom_in_tool" onclick="zoominFunction()"><i
+          class="fa-solid fa-magnifying-glass-plus"></i></a>
+      <a disabled id="zoom_value">100%</a>
+      <a class="zoom-out-tool" title="zoom out" id="zoom_out_tool" onclick="zoomoutFunction()"><i
+          class="fa-solid fa-magnifying-glass-minus"></i></a>
+
+    </div>
+
+
+  </section>
+
+
+  <!-- ***************************************** export Button ******************************************** -->
+  <div class="top-right-btn">
+    <div class="btn-group">
+      <a class="btn btn-success" type="button" id="toggleDropdownButton" onclick="exportFunction()">
+        Export
+      </a>
+      <button class="btn btn-success dropdown-toggle dropdown-toggle-split visually-hidden" type="button"
+        data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+        <span class="visually-hidden" id="exportOptions">Toggle Dropdown</span>
+      </button>
+      <ul class="dropdown-menu my-2">
+        <li><a class="dropdown-item" href="#" onclick="exportGLB()">Export as GLB</a></li>
+        <li><a class="dropdown-item" href="#" onclick="screenshotFunction('./transparent3.png')">Export as Image</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+
+  <!-- Modal HTML -->
+  <div id="sizeModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <div class="model-image-container">
+        <img id="modalImage" src="" alt="Size View" />
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <script>
+    function openPopup() {
+      // Get form data
+      var name = document.getElementById('customername').value;
+      var email = document.getElementById('customermail').value;
+      var phone = document.getElementById('customerphone').value;
+
+      // Open a new pop-up window/tab with the PHP script
+      var popupWindow = window.open('process_form.php?name=' + encodeURIComponent(name) + '&email=' + encodeURIComponent(email) + '&phone=' + encodeURIComponent(phone), '_blank', 'width=400,height=400');
+
+      // Handle actions after data saving is complete
+      popupWindow.onload = function () {
+
+        // Check if the PHP script echoed "Data saved successfully!"
+        var popupContent = popupWindow.document.body.innerText || popupWindow.document.body.textContent;
+        if (popupContent.includes('Thank You..')) {
+          // Trigger an alert in the base HTML file
+          if (popupWindow && popupWindow.opener) {
+            // popupWindow.opener.alert('Data saved successfully!');
+            // document.getElementById('details_model_id').classList.add('remove');
+            document.getElementById('details_model_id').classList.remove('show');
+
+            localStorage.setItem("name_terra", name);
+            localStorage.setItem("email_terra", email);
+            localStorage.setItem("phone_terra", phone);
+
+            var getSignInButton = document.getElementById('toggleDropdownButton');
+            getSignInButton.innerHTML = 'Signed In';
+            getSignInButton.style.pointerEvents = 'none';
+
+
+            var dropdownButton = document.getElementById('toggleDropdownButton');
+            var dropdown = new bootstrap.Dropdown(dropdownButton);
+            dropdown.show();
+
+            location.reload();
+
+
+          }
+        }
+      };
+
+      // Prevent the form from submitting in the base tab
+      return false;
+    }
+  </script>
+
+
+
+  <!-- Option 1: Bootstrap Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous">s</script>
+
+  <!-- Option 2: Separate Popper and Bootstrap JS -->
+  <!--
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous">s</script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous">s</script>
+    -->
+
+  <script src='https://code.jquery.com/jquery-3.7.0.js'></script>
+
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="./js/script2.js?v=2"></script>
+
+
+  <script src='https://superal.github.io/canvas2image/canvas2image.js'></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/0.4.1/html2canvas.min.js"></script>
+
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.2.0/model-viewer.min.js"></script>
+
+  <script src='https://cdn.jsdelivr.net/npm/a-color-picker@1.1.8/dist/acolorpicker.js'></script>
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.12.2/lottie.min.js'></script>
+  <script>
+    lottie.loadAnimation({
+      container: document.getElementById('nav_flip'),
+      renderer: 'svg',
+      loop: true,
+      autoplay: true,
+      path: './image/nav/page_flip.json'
+    });
+  </script>
+  <script src="./js/script3.js?v=2"></script>
+
+</body>
+
+</html>
